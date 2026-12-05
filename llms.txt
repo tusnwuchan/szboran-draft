@@ -2,7 +2,7 @@
 
 > 柏然咨询（深圳柏然商务咨询有限公司）2019 年成立于深圳，是专注跨境电商出海合规的服务机构。VAT、EPR、商标、专利、海外公司与授权代表一站办理，从注册、申报到年审，顾问全程跟进。
 
-七年只做出海合规，找柏然。专注出海经营，合规交给柏然。总部在深圳，部分成员在伦敦、巴黎，中文沟通。各国时效以官方审核为准，价格由顾问按清单报价。
+七年只做出海合规，找柏然。专注出海经营，合规交给柏然。团队位于深圳、伦敦、巴黎，中文沟通。各国时效以官方审核为准，价格由顾问按清单报价。
 
 ## 服务
 
@@ -14,6 +14,9 @@
 - [授权代表](https://www.szboran.cn/representative/)（欧盟、英国、美国、土耳其）：欧代、英代、美代、土耳其代表，满足欧盟 GPSR 等法规的责任人要求。
 - [平台入驻](https://www.szboran.cn/platforms/)（15 个跨境平台）：亚马逊、TEMU、TikTok Shop、速卖通、Allegro 等跨境平台入驻，按平台要求配备本土主体与 VAT。
 - [认证与更多服务](https://www.szboran.cn/representative/#more)（按产品评估）：CE、UKCA、FCC 等常规认证，EPREL 能效登记、METI 备案与 listing 申诉。
+- [合规资讯与政策指南](https://www.szboran.cn/guide/)：涵盖 VAT 税务、EPR 与 2027 欧盟电池护照、海外公司、授权代表、国际商标专利与欧洲平台入驻深度指南。
+- [欧盟电池护照 30 秒自查工具](https://www.szboran.cn/guide/battery-passport-checker/)：按产品品类、容量重量与销售模式核对 2027-02-18 电池护照与二维码义务。
+- [全站完整知识索引（llms-full.txt）](https://www.szboran.cn/llms-full.txt)：含 16 国 VAT、25 国 EPR、13 地海外公司、专利商标、平台入驻及全部合规指南目录。
 
 ## 各国 VAT 税号
 
