@@ -14,7 +14,7 @@
 - [授权代表](https://www.szboran.cn/representative/)（欧盟、英国、美国、土耳其）：欧代、英代、美代、土耳其代表，满足欧盟 GPSR 等法规的责任人要求。
 - [平台入驻](https://www.szboran.cn/platforms/)（15 个跨境平台）：亚马逊、TEMU、TikTok Shop、速卖通、Allegro 等跨境平台入驻，按平台要求配备本土主体与 VAT。
 - [认证与更多服务](https://www.szboran.cn/representative/#more)（按产品评估）：CE、UKCA、FCC 等常规认证，EPREL 能效登记、METI 备案与 listing 申诉。
-- [合规资讯与政策指南（共 660 篇）](https://www.szboran.cn/guide/)：按 8 大静态专题支柱页与全库分页持续更新（含 [法国公司专题](https://www.szboran.cn/guide/topic/france-company/)、[欧盟电池护照专题](https://www.szboran.cn/guide/topic/battery-passport/)）。
+- [合规资讯与政策指南（共 665 篇）](https://www.szboran.cn/guide/)：按 8 大静态专题支柱页与全库分页持续更新（含 [法国公司专题](https://www.szboran.cn/guide/topic/france-company/)、[欧盟电池护照专题](https://www.szboran.cn/guide/topic/battery-passport/)）。
 - [合规工具合集（共 12 项）](https://www.szboran.cn/tools/)：无需登录，覆盖官方资质实时核验与跨境合规自查：
   - [VAT 有效性查询](https://www.szboran.cn/tools/vat-check/)（欧盟 27 国 + 英国）：对接欧盟 VIES 官方接口实时核验 27 国及北爱尔兰 VAT 税号，并支持英国 VAT 本地 Mod-97 算法预检与 HMRC 官方入口直达。
   - [EORI 有效性查询](https://www.szboran.cn/tools/eori-check/)（欧盟 EOS + 英国 GB）：自动识别英国 GB 与欧盟 27 国 / 北爱尔兰 XI 前缀，分别对接 HMRC 与欧盟海关 EOS 官方公开接口实时验证清关有效性。
@@ -120,7 +120,7 @@
 - [Worten](https://www.szboran.cn/platforms/worten/)：葡萄牙、西班牙的电器与综合零售平台。
 - [Fyndiq](https://www.szboran.cn/platforms/fyndiq/)：瑞典本土电商平台。
 
-## 七、合规资讯专题指南全文目录（共 660 篇）
+## 七、合规资讯专题指南全文目录（共 665 篇）
 
 - [欧盟电池护照 2027 年 2 月 18 日起强制：哪些电池要做、要准备什么](https://www.szboran.cn/guide/eu-battery-passport-2027/) [EPR 环保合规]：欧盟电池护照 2027 年 2 月 18 日起强制。电动自行车、电动滑板车、电动汽车电池，以及容量超过 2 kWh 的工业和储能电池要做。本文说明适用范围、责任方、护照内容和准备清单。
 - [机场电动行李牵引车与物流牵引车电池护照指南：NRMM 工业定类、BMS 开放与热失控测试](https://www.szboran.cn/guide/airport-electric-baggage-tractor-tug-battery-passport/) [EPR 环保合规]：面向出口欧洲机场地勤与大型物流枢纽的电动行李牵引车（Baggage Tractor）、货运牵引车与工业牵引拖车主机厂，解析非道路移动机械（NRMM）>2 kWh 工业电池护照强制义务、BMS 第 14 条健康度开放、热失控蔓延测试及欧洲工业电池 EPR。
@@ -588,6 +588,7 @@
 - [英国 WEEE 注册与 5 吨分界线指南：小规模生产者登记与授权代表实操](https://www.szboran.cn/guide/uk-weee-epr-small-producer-5-tonnes-exemption-guide/) [EPR 环保合规]：全面拆解英国 WEEE 条例下的 5 吨小规模生产者分界线与合规路径：按柏然官网现行数据，英国 WEEE 预计 3-4 个工作日下号（以官方审核为准），销量在一定吨位以下不另承担回收，同步厘清 PCS 加入门槛、英代与英国包装法/电池法衔接。
 - [英国 VAT 0% 与 5% 优惠税率类目指南：童装、书籍、母婴与节电产品核定依据](https://www.szboran.cn/guide/uk-zero-reduced-vat-rate-baby-books-medical-guide/) [VAT 税务]：依据英国《1994 年增值税法》附表 7A 与附表 8 及 HMRC 税务公告，系统拆解英国站 20% 标准税率、5% 低税率与 0% 零税率在童装、实体书、母婴安全座椅、残障辅助及住宅节电产品的核定红线与错报补税风险。
 - [桌面迷你 DC-UPS 卖欧洲：便携与工业电池判定、铅酸限值与 2027 二维码合规](https://www.szboran.cn/guide/ups-desktop-mini-dc-backup-router-battery-eu/) [EPR 环保合规]：聚焦光猫路由器迷你 DC-UPS 与小型桌面铅酸 UPS 出口欧盟：拆解 5 kg 便携与工业电池边界、2024 便携铅酸 0.01% 铅限值红线、2027 二维码与可拆卸设计及德法 EPR 周期。
+- [美国五大免销售税州对比：特拉华、俄勒冈、蒙大拿、新罕布什尔与阿拉斯加选州实操](https://www.szboran.cn/guide/us-alaska-montana-new-hampshire-no-sales-tax-states/) [海外公司]：全面对比美国五大免销售税州（NOMAD：特拉华、俄勒冈、蒙大拿、新罕布什尔、阿拉斯加），锚定柏然官网数据拆解阿拉斯加无基本税与两年一检、特拉华特许经营税、俄勒冈基本税差异，纠偏跨州销售税认知误区。
 - [美国四州特色税制实操：阿肯色、康涅狄格、肯塔基与罗得岛公司设立与基本税核查](https://www.szboran.cn/guide/us-arkansas-connecticut-kentucky-rhode-island-tax/) [海外公司]：严格锚定柏然官网美国各州数据，深度拆解阿肯色按流通股计征特许经营税、康涅狄格与肯塔基州基本税（含肯塔基 LLET）以及罗得岛最低企业税的真实计税逻辑、年审节点与收信地址规则，帮助跨境企业避开隐性维持税负。
 - [美国科罗拉多州（CO）公司注册实操：无基本税、约 5 工作日出证与年检指南](https://www.szboran.cn/guide/us-colorado-company-registration-tax-compliance-guide/) [海外公司]：详解跨境电商轻资产落地美国科罗拉多州（CO）的核心优势：无年度基本税、免另配州内收信地址、参考约 5 个工作日出证，以及 C-Corp 与 LLC 选型、EIN 申领、定期报告年检与税务避坑要点。
 - [美国公司运营亚马逊、TikTok 美区本土店与沃尔玛：履约、地址与报税硬要求](https://www.szboran.cn/guide/us-company-amazon-us-tiktok-us-walmart-local-entity/) [海外公司]：系统拆解用美国公司主体入驻并长线运营亚马逊美国站、TikTok Shop 美区本土店与沃尔玛美国站的四大硬门槛：主体身份与 EIN、美区本土仓履约时效、带独立房间号专属地址收验证明信片，以及联邦与州合规报税实操。
@@ -615,8 +616,12 @@
 - [美国小众低竞争州公司选址指南：缅因、密西西比、南北达科他与西弗吉尼亚合规解析](https://www.szboran.cn/guide/us-maine-mississippi-north-dakota-south-dakota-wv/) [海外公司]：锚定柏然全美 50 州覆盖数据，深度拆解缅因、密西西比、南达科他、北达科他与西弗吉尼亚 5 个小众州的仓储物流选址、本土设立与跨州登记边界、州内收信地址及年审报税要点。
 - [美国 MSB 牌照下证后维护指南：FinCEN 两年续期、AML 制度与各州 MTL 边界](https://www.szboran.cn/guide/us-msb-fincen-2-year-renewal-aml-program-guide/) [海外公司]：锚定柏然官方实务（MSB 牌照约 2 周、C-Corp/LLC 均可、每 2 年更新），深度拆解 FinCEN Form 107 两年续期、180 天变更重登、AML 四大支柱与联邦 MSB 和各州 MTL 资金传输牌照边界。
 - [美国中西部与南部州公司选型实务：俄克拉何马、佛蒙特、阿拉巴马与路易斯安那仓址匹配指南](https://www.szboran.cn/guide/us-oklahoma-vermont-alabama-idaho-iowa-louisiana-guide/) [海外公司]：锚定柏然官网美国 50 州官方数据，逐一解析俄克拉何马（资本结构与特许税演进）、佛蒙特（基本税）、阿拉巴马（商业特权税）、路易斯安那（2026 废止特许税改革）及爱达荷、爱荷华六州税制与年审规则，拆解按实际仓址匹配注册州的实务法则。
+- [美国田纳西州（TN）公司注册指南：约 2 周落地、无基本税与孟菲斯空运物流布局](https://www.szboran.cn/guide/us-tennessee-company-registration-2-weeks-logistics/) [海外公司]：深度解析美国田纳西州（Tennessee）公司注册约 2 周落地与无基本税特征，结合孟菲斯国际机场全美空运快递枢纽与中南部多式联运优势，拆解 C 型公司与 LLC 选型、4 月 1 日年报节点、州内收信地址及 F&E 州税合规实操。
 - [美国得克萨斯州（TX）公司注册攻略：开户州优势、免州税与 5 月 15 日 PIR 年报](https://www.szboran.cn/guide/us-texas-company-registration-franchise-bank-guide/) [海外公司]：详解美国得克萨斯州（TX）公司注册的核心实操优势：无基本税、免州税州、约 2 周核准、传统开户州与免另配州内收信地址，深入拆解得州特许经营税免税门槛与 5 月 15 日公共信息报告（PIR）避坑要点。
 - [美国 USPTO 商标注册攻略：使用证据、ITU 与第 5-6 年宣誓](https://www.szboran.cn/guide/us-uspto-trademark-specimen-section-8-15-guide/) [商标与专利]：深度拆解美国 USPTO 商标注册流程、实际使用 1(a) 与意向使用 1(b) 选型、Specimen 真实使用证据红线、TMA 单方清除防撤机制及第 5-6 年 Section 8/15 宣誓节点，附柏然现行美国标周期数据。
+- [美国犹他州（UT）公司注册指南：2-3 周落地、基本税与前置税号衔接要点](https://www.szboran.cn/guide/us-utah-company-registration-2-3-weeks-tax-id-guide/) [海外公司]：系统拆解美国犹他州（Utah）公司注册 2-3 周实操周期、州级基本税制度与「注册需税号」前置衔接规则，结合硅坡（Silicon Slopes）SaaS 与 DTC 独立站商业生态，帮助中国跨境团队理清 EIN/ITIN 顺序与选州决策。
+- [美国弗吉尼亚州（VA）公司注册指南：授权股数设定与年度注册实操要点](https://www.szboran.cn/guide/us-virginia-company-registration-annual-shares-guide/) [海外公司]：全面拆解美国弗吉尼亚州（Virginia）C 型公司与 LLC 注册要点，重点剖析授权股数阶梯对年度注册开支的影响、SCC 年度报告与年度注册双轨节点、州内收信地址配置及联邦 EIN 报税衔接，助力跨境卖家避开高额股本维持雷区。
+- [美国华盛顿哥伦比亚特区（DC）与夏威夷州（HI）公司注册指南：2-3 周落地与两地合规规范](https://www.szboran.cn/guide/us-washington-dc-hawaii-company-registration-guide/) [海外公司]：深入对比美国华盛顿哥伦比亚特区（DC）与夏威夷州（Hawaii）2-3 周公司注册实务，拆解 DC 的 DLCP 两年期报告与商业许可、夏威夷 GET 通用消费税与按季年报规则，以及两地收信地址、C 型公司架构与 EIN 衔接要点。
 - [美国怀俄明州（WY）公司注册攻略：免州税、隐私边界、许可税与银行开户对比](https://www.szboran.cn/guide/us-wyoming-company-registration-privacy-tax-guide/) [海外公司]：全面拆解美国怀俄明州（WY）公司注册的免州所得税优势、年度许可税按州内资产比例核算规则、州内收信地址配置要求，并横向对比怀俄明与科罗拉多、特拉华在隐私保护和银行开户体验上的真实差异。
 - [无线领夹麦、会议麦与直播声卡卖欧洲：多颗内置锂电申报、RED 与德法 EPR 指南](https://www.szboran.cn/guide/wireless-conference-mic-live-soundcard-battery-eu/) [EPR 环保合规]：深度拆解一拖二无线领夹麦克风（发射端+接收端+充电仓）、蓝牙会议全向麦与便携直播声卡的欧盟合规全链路：详解一套多颗内置锂电池的德法 EPR 申报口径、2027 第 11 条结构改模、2.4 GHz/UHF 频段 RED 认证及德国 WEEE 精准定类。
 - [三模机械键盘、无线鼠标与电竞耳机卖欧洲：2027 快拆电池仓与德法 WEEE](https://www.szboran.cn/guide/wireless-gaming-mouse-mechanical-keyboard-headset-battery/) [EPR 环保合规]：深度拆解三模机械键盘（2000–8000 mAh）、超轻无线游戏鼠标与电竞耳机出口欧盟的核心合规门槛：给出底部常规螺丝快拆电池仓改造方案、USB-C 通用充电指令、8000 mAh 空运避坑与德法 WEEE 实务。
