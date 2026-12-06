@@ -14,8 +14,20 @@
 - [授权代表](https://www.szboran.cn/representative/)（欧盟、英国、美国、土耳其）：欧代、英代、美代、土耳其代表，满足欧盟 GPSR 等法规的责任人要求。
 - [平台入驻](https://www.szboran.cn/platforms/)（15 个跨境平台）：亚马逊、TEMU、TikTok Shop、速卖通、Allegro 等跨境平台入驻，按平台要求配备本土主体与 VAT。
 - [认证与更多服务](https://www.szboran.cn/representative/#more)（按产品评估）：CE、UKCA、FCC 等常规认证，EPREL 能效登记、METI 备案与 listing 申诉。
-- [合规资讯与政策指南（共 610 篇）](https://www.szboran.cn/guide/)：按 8 大静态专题支柱页与全库分页持续更新（含 [法国公司专题](https://www.szboran.cn/guide/topic/france-company/)、[欧盟电池护照专题](https://www.szboran.cn/guide/topic/battery-passport/)）。
-- [欧盟电池护照 30 秒交互自查工具](https://www.szboran.cn/guide/battery-passport-checker/)、[海外公司 13 地智能选型器](https://www.szboran.cn/guide/overseas-company-matcher/)、[欧洲 25 国 VAT+EPR 自查器](https://www.szboran.cn/guide/eu-vat-epr-checker/)：均基于柏然官网实时官方数据。
+- [合规资讯与政策指南（共 613 篇）](https://www.szboran.cn/guide/)：按 8 大静态专题支柱页与全库分页持续更新（含 [法国公司专题](https://www.szboran.cn/guide/topic/france-company/)、[欧盟电池护照专题](https://www.szboran.cn/guide/topic/battery-passport/)）。
+- [合规工具合集（共 12 项）](https://www.szboran.cn/tools/)：无需登录，覆盖官方资质实时核验与跨境合规自查：
+  - [VAT 有效性查询](https://www.szboran.cn/tools/vat-check/)（欧盟 27 国 + 英国）：对接欧盟 VIES 官方接口实时核验 27 国及北爱尔兰 VAT 税号，并支持英国 VAT 本地 Mod-97 算法预检与 HMRC 官方入口直达。
+  - [EORI 有效性查询](https://www.szboran.cn/tools/eori-check/)（欧盟 EOS + 英国 GB）：自动识别英国 GB 与欧盟 27 国 / 北爱尔兰 XI 前缀，分别对接 HMRC 与欧盟海关 EOS 官方公开接口实时验证清关有效性。
+  - [EPR 有效性查询](https://www.szboran.cn/tools/epr-check/)（法 / 德 / 英 / 西 / 波）：直连法国生态转型署 ADEME SYDEREP 公开名录实时查询 IDU 注册记录，并提供德国 LUCID、EAR WEEE/电池法等格式预检与官方入口直达。
+  - [英国 CDS 账户检验](https://www.szboran.cn/tools/cds-check/)（英国 CDS / PVA）：实时核验英国清关 GB EORI 前置有效性，对照 HMRC 官方规则梳理 CDS 与 PVA 递延账户自查要点、MPIVS 账单节点与官方查验路径。
+  - [跨境 VAT 算税工具](https://www.szboran.cn/tools/vat-calculator/)（覆盖 16 个国家）：严格取自柏然官网 16 国 VAT / JCT / GST 真实标准税率，即时测算含税售价、不含税净价与应计销项税额，并附欧洲仓与 OSS 路径参考。
+  - [欧洲合规日历](https://www.szboran.cn/tools/calendar/)（VAT + EPR 全周期）：同步官网 16 国 VAT 与 25 国 EPR 申报频次数据，按国家与频次筛选月报、季报、年报、ZM/ECL/B2B 及奥地利季度窗口、2027 电池护照节点。
+  - [GPSR 与认证自查](https://www.szboran.cn/tools/gpsr-cert-checker/)（欧 / 英 / 美 / 日 / 土）：按目标市场与产品属性核对是否需要欧代、英代、美代、日本 METI、CE/UKCA/FCC/CPC/UL 检测及 EPREL 能效登记，附产品合规标签核对项。
+  - [195 国商标与专利速查](https://www.szboran.cn/tools/ip-lookup/)（195 国商标 · 8 地专利）：在线检索柏然官网 195 个国家和地区商标注册周期、证书形式、所需材料及 8 地外观/发明专利保护期，并附 EUIPO/USPTO/WIPO 官方查询直达。
+  - [跨境平台准入速查](https://www.szboran.cn/tools/platform-checker/)（15 个主流跨境平台）：覆盖亚马逊、TEMU、TikTok Shop、速卖通、Cdiscount、OTTO、Allegro、eMAG、乐华梅兰等 15 个平台，快速对照所需本土公司主体与参考周期。
+  - [欧盟电池护照自查](https://www.szboran.cn/guide/battery-passport-checker/)（2027-02-18 强制）：依据欧盟《电池法》(EU) 2023/1542 与欧委会 V4 指南，点选产品类型、容量规格与销售渠道，30 秒核对是否须配备电池护照及二维码要求。
+  - [欧洲 25 国 VAT+EPR 清单](https://www.szboran.cn/guide/eu-vat-epr-checker/)（欧洲 25 国覆盖）：选择目标欧洲销售国家与产品带电/海外仓属性，即时对照官网最新数据列出 VAT 税率周期、EORI 与包装法/WEEE/电池法清单并支持复制。
+  - [海外公司 13 地选型](https://www.szboran.cn/guide/overseas-company-matcher/)（13 地 + 美国 50 州）：结合目标市场与平台入驻、品牌运营或税务诉求，快速匹配法国 SAS、波兰、德国、英国、中国香港、韩国或美国重点州主体注册方案。
 
 ## 二、各国 VAT 税号服务（共 16 个国家与地区）
 
@@ -26,10 +38,10 @@
 - [西班牙 VAT（Spain）](https://www.szboran.cn/vat/es/)：标准税率 21%；预计时效 2-3 个月；申报周期 季度申报，另有年度申报；EORI：约 4-6 周
 - [波兰 VAT（Poland）](https://www.szboran.cn/vat/pl/)：标准税率 23%；预计时效 3-4 周；申报周期 月度申报，每年 12 次；EORI：约 4-5 周
 - [捷克 VAT（Czechia）](https://www.szboran.cn/vat/cz/)：标准税率 21%；预计时效 3-4 周；申报周期 月度申报，每年 12 次；EORI：约 4-5 周
-- [爱尔兰 VAT（Ireland）](https://www.szboran.cn/vat/ie/)：标准税率 23%；预计时效 8-10 周；申报周期 季度申报，每年 4 次；EORI：欧盟 EORI 通用，可在波兰等国办理
-- [奥地利 VAT（Austria）](https://www.szboran.cn/vat/at/)：标准税率 20%；预计时效 4-8 周；申报周期 季度申报，另有年度申报；EORI：欧盟 EORI 通用，可在波兰等国办理
+- [爱尔兰 VAT（Ireland）](https://www.szboran.cn/vat/ie/)：标准税率 23%；预计时效 8-10 周；申报周期 季度申报，每年 4 次；EORI：欧盟 EORI 通用，建议优先考虑波兰或荷兰办理
+- [奥地利 VAT（Austria）](https://www.szboran.cn/vat/at/)：标准税率 20%；预计时效 4-8 周；申报周期 季度申报，另有年度申报；EORI：欧盟 EORI 通用，建议优先考虑波兰或荷兰办理
 - [荷兰 VAT（Netherlands）](https://www.szboran.cn/vat/nl/)：标准税率 21%；预计时效 4-6 周；申报周期 季度申报，另有年度申报；EORI：约 1 周
-- [瑞典 VAT（Sweden）](https://www.szboran.cn/vat/se/)：标准税率 25%；预计时效 4-8 周；申报周期 季度申报，另有年度申报；EORI：欧盟 EORI 通用，可在波兰等国办理
+- [瑞典 VAT（Sweden）](https://www.szboran.cn/vat/se/)：标准税率 25%；预计时效 4-8 周；申报周期 季度申报，另有年度申报；EORI：欧盟 EORI 通用，建议优先考虑波兰或荷兰办理
 - [阿联酋 VAT（United Arab Emirates）](https://www.szboran.cn/vat/ae/)：标准税率 5%；预计时效 约 1 周；申报周期 季度申报，每年 4 次；EORI：不涉及
 - [沙特 VAT（Saudi Arabia）](https://www.szboran.cn/vat/sa/)：标准税率 15%；预计时效 2-3 周；申报周期 季度申报，每年 4 次；EORI：不涉及
 - [日本 JCT 消费税（Japan）](https://www.szboran.cn/vat/jp/)：标准税率 10%；预计时效 6-8 周；申报周期 年度申报；EORI：不涉及
@@ -108,7 +120,7 @@
 - [Worten](https://www.szboran.cn/platforms/worten/)：葡萄牙、西班牙的电器与综合零售平台。
 - [Fyndiq](https://www.szboran.cn/platforms/fyndiq/)：瑞典本土电商平台。
 
-## 七、合规资讯专题指南全文目录（共 610 篇）
+## 七、合规资讯专题指南全文目录（共 613 篇）
 
 - [欧盟电池护照 2027 年 2 月 18 日起强制：哪些电池要做、要准备什么](https://www.szboran.cn/guide/eu-battery-passport-2027/) [EPR 环保合规]：欧盟电池护照 2027 年 2 月 18 日起强制。电动自行车、电动滑板车、电动汽车电池，以及容量超过 2 kWh 的工业和储能电池要做。本文说明适用范围、责任方、护照内容和准备清单。
 - [机场电动行李牵引车与物流牵引车电池护照指南：NRMM 工业定类、BMS 开放与热失控测试](https://www.szboran.cn/guide/airport-electric-baggage-tractor-tug-battery-passport/) [EPR 环保合规]：面向出口欧洲机场地勤与大型物流枢纽的电动行李牵引车（Baggage Tractor）、货运牵引车与工业牵引拖车主机厂，解析非道路移动机械（NRMM）>2 kWh 工业电池护照强制义务、BMS 第 14 条健康度开放、热失控蔓延测试及欧洲工业电池 EPR。
@@ -121,6 +133,7 @@
 - [电动果园拖拉机与农田除草机器人出口欧盟：工业电池护照、泥水耐候打标与机械法规协同](https://www.szboran.cn/guide/autonomous-agricultural-tractor-weeding-robot-battery-eu/) [EPR 环保合规]：深度解析电动果园拖拉机（15–50 kWh）与农田除草机器人（3–15 kWh）在欧盟《电池法》(EU) 2023/1542 下的工业电池护照、防泥水农药激光铭牌、机械法规 (EU) 2023/1230 协同与欧洲农业大国 EPR 布局。
 - [无人售货机与智能快递柜备电卖欧洲：固定工业 >2 kWh 护照、低温安全与工业 EPR](https://www.szboran.cn/guide/autonomous-retail-vending-kiosk-backup-battery-eu/) [EPR 环保合规]：深度拆解无人售货机与户外智能快递柜备用锂电池出口欧盟核心红线：解析固定式工业备电 >2 kWh 电池护照与第 12 条 SBESS 安全、欧洲严冬低温充放电防护、钠电替代及多国工业 EPR 注册。
 - [比利时 Bebat 电池法合规指南：6-8 周含 AR 注册、荷法德三语标签与安特卫普清关](https://www.szboran.cn/guide/belgium-bebat-battery-epr-trilingual-passport-guide/) [EPR 环保合规]：全面拆解比利时 Bebat 电池法（6-8 周、年度申报含授权代表）注册实务，直击荷法德三官方语言区安全警示与电池标签痛点、安特卫普港电池清关查验及 2027-02-18 全品类二维码与电池护照落地方案。
+- [比利时包装法（Fost Plus）与 WEEE（Recupel）合规全指南：6-8 周含 AR 与双语申报实操](https://www.szboran.cn/guide/belgium-fost-plus-recupel-packaging-weee-epr-guide/) [EPR 环保合规]：详解跨境卖家布局亚马逊比利时站与 Bol.com 必办的比利时 EPR 合规：拆解 Fost Plus 包装法、Recupel 电子电气设备（WEEE）与 Bebat 电池法 6-8 周年度申报流程、授权代表（AR）强制要求及荷法双语区实操要点。
 - [荷比 Bol.com 入驻门槛与合规指南：荷兰 VAT/EORI、荷比 EPR 与双语落标](https://www.szboran.cn/guide/bol-netherlands-belgium-marketplace-compliance-guide/) [跨境平台合规]：深度解析荷比本土第一综合电商平台 Bol.com 的入驻准入门槛，涵盖荷比本土商业登记、荷兰 VAT（21% 税率、4-6 周）与快速荷兰 EORI（约 1 周）、荷兰与比利时两国 EPR 及荷语/法语双语产品安全合规实操。
 - [保加利亚电池法月度申报与西里尔字母标签实操：巴尔干清关合规指南](https://www.szboran.cn/guide/bulgaria-battery-epr-monthly-compliance-guide/) [EPR 环保合规]：拆解保加利亚电池法（约 8-10 周、月度申报、不含回收）登记与实际回收对接逻辑，深度解析保加利亚语（西里尔字母）安全说明书规范、避免俄语混用雷区，以及保加利亚与罗马尼亚、希腊巴尔干清关协同策略。
 - [充气应急启动一体机卖欧洲：便携锂电 vs SLI 定类与 CE/UN38.3 指南](https://www.szboran.cn/guide/car-jump-starter-with-air-compressor-combo-battery-eu/) [EPR 环保合规]：深度拆解充气应急启动一体机（汽车搭电宝+高压打气泵+移动电源多合一）出口欧盟的核心合规框架：厘清便携锂电与 SLI 启动电池定类边界、第 11 条高倍率可拆换、100Wh UN38.3 空海运分界、CE 多指令认证与德法英 EPR 实操。
@@ -138,6 +151,7 @@
 - [捷克电池法 EPR 实操：MŽP 登记、Ecobat 回收衔接与泛欧捷克仓合规](https://www.szboran.cn/guide/czech-mzp-ecobat-battery-epr-passport-guide/) [EPR 环保合规]：深度解析捷克环境部（MŽP）电池生产者登记（约 2-3 周、年度申报、不含回收）与 ECOBAT 回收组织另行衔接实务，厘清亚马逊中欧计划（CEE）捷克仓带电库存的 VAT、EPR 及 2027 电池护照要求。
 - [捷克 VAT（3-4 周）与中欧仓（CEE）全解：21% 月报、B2B 与捷克 EORI](https://www.szboran.cn/guide/czech-vat-registration-3-4-weeks-monthly-b2b-guide/) [VAT 税务]：锚定捷克 21% 标准税率、3-4 周下号、每年 12 次月度申报（含 B2B）与捷克 EORI（4-5 周），系统解析亚马逊德国站中欧计划（CEE）德波捷三仓税务协同、DPH/KH/SH 三表申报及捷克 EPR 配套。
 - [丹麦 DPA 电池法实操指南：6-10 周年度申报、LMT 电助力车抽查重点与丹麦语护照](https://www.szboran.cn/guide/denmark-dpa-battery-epr-passport-compliance-guide/) [EPR 环保合规]：系统解析丹麦生产者责任系统（DPA）电池法 6-10 周注册与年度申报流程，结合哥本哈根 LMT 电助力车及电动货运单车高渗透市场监管重点，拆解 2027-02-18 丹麦语电池护照、安全说明与抽查避雷实操。
+- [丹麦全新包装法 EPR（6-10 周）与 WEEE 10 吨免申报边界：DPA 登记与 2026 申报实操](https://www.szboran.cn/guide/denmark-dpa-packaging-epr-2025-2026-new-rules/) [EPR 环保合规]：紧扣丹麦 2025 年 10 月正式落地的全新包装法 EPR 制度，详解 DPA（Dansk Producentansvar）登记、8 吨包装明细申报界线、生态分级要求，以及丹麦 WEEE（6-10 周）10 吨以下免申报与电池法实操要点。
 - [无线数位板、电容触控笔与电子手写板卖欧洲：2027 锂电可拆卸与超级电容合规](https://www.szboran.cn/guide/digital-drawing-tablet-stylus-pen-battery-eu/) [EPR 环保合规]：深度拆解无线数位板、主动电容触控笔及 LCD 电子手写板出口欧盟的电池合规路径：解析细长笔身 2027 第 11 条可拆卸困局、纯双电层超级电容避坑路线、数位屏 WEEE 屏幕类目与德法意西 EPR 实务。
 - [可视采耳勺、OTC 辅听器与智能耳温枪卖欧盟：微电芯豁免争议、RED 与 2027 标签](https://www.szboran.cn/guide/digital-hearing-amplifier-otc-ear-cleaner-battery-eu/) [EPR 环保合规]：深度拆解可视采耳勺、OTC 辅听器与智能耳温枪出口欧盟的核心电池与无线合规：剖析极微型软包电芯在 2027 电池法第 11 条与 (EU) 2026/1770 下的豁免争议、Wi-Fi 图传 RED 网络安全、MDR 红线与缩微二维码标签规则。
 - [折叠电子琴、无线 MIDI 键盘与便携合成器卖欧洲：WEEE 与 2027 电池合规](https://www.szboran.cn/guide/digital-piano-midi-controller-portable-synth-battery-eu/) [EPR 环保合规]：深度拆解折叠电子琴、无线蓝牙 MIDI 键盘与便携合成器出口欧盟的合规要点：厘清 88 键折叠琴 WEEE 50 cm 尺寸归类红线、2027 第 11 条底壳独立可拆电池仓优化、CE-EMC/RED 与欧洲 EPR。
@@ -416,7 +430,7 @@
 - [多海外主体跨境企业 ERP 分账与进销存合规指南：防止母子公司混账](https://www.szboran.cn/guide/overseas-company-ecommerce-erp-multi-entity-sync/) [海外公司]：拆解跨境电商同时运营香港、英国、美国、德国、波兰等多海外公司时的 ERP 分账与进销存隔离架构，围绕独立采购单、头程提单、海外仓库存批次与财务凭证闭环，防范母子公司混账、税务稽查与平台关联风险。
 - [欧洲本土化用工起步指南：英国 PAYE、法国社保警戒证明与波兰本地董事对比](https://www.szboran.cn/guide/overseas-company-europe-employee-social-cost-map/) [海外公司]：锚定柏然欧洲公司真实配套服务，系统对比英国 PAYE 雇员申报回执、法国 URSSAF 社保警戒证明与波兰本地董事（含 PESEL/ePUAP）三条本土化合规路径的起办门槛、核验场景与落地排期，助力卖家顺利通过欧洲平台与税局实质核查。
 - [跨境品牌出售与融资前海外公司合规尽调：主体、知产与税务清理清单](https://www.szboran.cn/guide/overseas-company-exit-merger-brand-sale-due-diligence/) [海外公司]：面向计划股权融资或出售亚马逊与独立站品牌的跨境卖家，系统拆解资产收购与股权交易两类模式下的海外主体剥离、代持清理、商标专利归集、多国 VAT/所得税清白核查与 EPR/GPSR 排雷全清单。
-- [拥有欧洲本土公司（法/德/波/荷）如何彻底解决 IOR 进口商难题？](https://www.szboran.cn/guide/overseas-company-local-warehouse-customs-importer/) [海外公司]：面对欧盟海关 UCC 查验趋严、GPSR 全面适用、EPREL 欧盟供应商验真及 2027 欧盟新电池法落地，系统拆解依托法、德、波、荷真实本土公司搭建自有欧盟 IOR 的清关、递延与合规长期护城河。
+- [欧洲本土公司（法/德/波/荷）自建 IOR 进口商：破局海关查验与合规护城河](https://www.szboran.cn/guide/overseas-company-local-warehouse-customs-importer/) [海外公司]：深度拆解在欧盟海关查验趋严、GPSR、EPREL 与新电池法全面落地的背景下，中国卖家如何借法国、德国、波兰或荷兰本土公司自建 IOR 进口商体系，规避货代借壳清关断链风险并夯实欧洲长期合规护城河。
 - [海外公司不经营了怎么办？香港、英国、美国、德国等 13 地年审维护与规范注销指南](https://www.szboran.cn/guide/overseas-company-maintenance-deregistration-13-regions/) [海外公司]：拆解中国香港、英国、美国、德国等 13 地海外公司年审维护与规范注销流程：详解香港 6-8 个月注销、英国 Companies House 除名与 ECCTA 核验、美国州解散及 5472 报税红线，严防直接弃置引发罚单与资产冻结。
 - [跨境卖家使用“挂名本土董事”的 5 大法律与资金失控风险警示与合规替代方案](https://www.szboran.cn/guide/overseas-company-nominee-director-legal-risk-alert/) [海外公司]：深度剖析跨境卖家为追求本土店权重而违规雇佣陌生“挂名本土董事”面临的银行签字权失控、平台视频复审失联、关联扫号连坐、英国 ECCTA 与欧盟 UBO 穿透追责 5 大惨痛雷区，并给出合规海外主体替代路径。
 - [海牙认证（Apostille）vs 使领馆双认证：13 地海外公司设立公证速查表](https://www.szboran.cn/guide/overseas-company-notarization-apostille-consulate/) [海外公司]：全面厘清海牙附加证明书（Apostille）、使领馆双认证与驻华使领馆现场公证的核心区别，一张表速查中国香港、英美、德法意西荷波、塞浦路斯、罗马尼亚、土耳其、韩国 13 地海外公司设立公证路径与原件避坑要点。
@@ -497,6 +511,7 @@
 - [西班牙 WEEE（RII-AEE）注册：2-3 周下号、增类扩充与皇家法令 110/2015](https://www.szboran.cn/guide/spain-weee-epr-raee-registration-annual-filing-guide/) [EPR 环保合规]：拆解西班牙 WEEE（RAEE / RII-AEE）电子电气 EPR 合规全流程：依据皇家法令 110/2015 详解 7 大类目 50 cm 尺寸划分、2-3 周注册与增类增品牌（以官方审核为准）、年度申报、SCRAP 体系及西语发票标签要点。
 - [瑞典、丹麦与爱尔兰 EPR 对比：10 吨豁免规则与月报/年报差异指南](https://www.szboran.cn/guide/sweden-denmark-ireland-epr-weee-packaging-guide/) [EPR 环保合规]：深度拆解瑞典、丹麦与爱尔兰三国 EPR 包装法、WEEE 与电池法规则差异：锚定柏然官网现行数据，厘清丹麦 WEEE 10 吨以下免报、爱尔兰包装 10 吨以下免回收、瑞典 WEEE 月报与爱尔兰 WEEE/电池月报机制，助力精准排期避坑。
 - [瑞典电池法实操：6-10 周季度申报含 AR、El-Kretsen 与瑞典语安全指南](https://www.szboran.cn/guide/sweden-naturvardsverket-battery-epr-passport-guide/) [EPR 环保合规]：深度解析瑞典环保局（Naturvårdsverket）电池法 6-10 周含授权代表注册、高频季度申报与 El-Kretsen 回收体系衔接，拆解瑞典语安全说明、KemI 重金属抽查及 2027-02-18 欧盟电池护照北欧落地实务。
+- [瑞典包装法（8-12 周）与 WEEE 月报（6-8 周）实操指南：环保局登记与北欧电商合规](https://www.szboran.cn/guide/sweden-npa-el-kretsen-packaging-weee-monthly-guide/) [EPR 环保合规]：全面拆解亚马逊瑞典站与 Fyndiq 卖家的瑞典 EPR 合规路径：涵盖瑞典环保局 Naturvårdsverket 登记、NPA 包装回收（8-12 周含基础回收）、El-Kretsen WEEE 月度申报（6-8 周）与电池法季度申报（6-10 周含 AR）核心要点。
 - [瑞典 VAT 注册（4-8 周、25% 标准税率）与北欧电商税务实操指南](https://www.szboran.cn/guide/sweden-vat-4-8-weeks-25-percent-nordic-guide/) [VAT 税务]：深度解析瑞典 VAT 4-8 周注册、25% 标准税率、季报加年报机制及 Skatteverket 申报规范，拆解亚马逊瑞典站泛欧仓与瑞典本土平台 Fyndiq 税务合规、欧盟 EORI 通用配置及瑞典高频 EPR 协同要点。
 - [瑞士 INOBAT 电池法与 SENS 回收指南：非欧盟法规差异、三语标签及直邮实操](https://www.szboran.cn/guide/switzerland-inobat-sens-battery-non-eu-guide/) [EPR 环保合规]：瑞士属非欧盟与非欧洲经济区市场，欧盟 EPR 注册号无法跨国通用。本文解析瑞士 ChemRRV 条例下 INOBAT 电池法与 SENS 电子回收（约 6-8 周、季度申报，以官方审核为准）、欧盟电池护照互认边界、德法意三语标签与跨境直邮要点。
 - [边缘计算微基站与 48V 100Ah 机架式锂电模块：欧盟电池护照、并联赋码与 BMS 接口](https://www.szboran.cn/guide/telecom-micro-base-station-edge-server-lfp-battery-eu/) [EPR 环保合规]：深度拆解边缘计算微基站与 19 英寸机架式 48V 100Ah（4.8 kWh）磷酸铁锂模块出口欧洲合规：明确 >2 kWh 电池护照强制边界、多并联机柜赋码层级、第 14 条 BMS 数据开放与多国工业 EPR 排期。
