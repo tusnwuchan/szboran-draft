@@ -14,7 +14,7 @@
 - [授权代表](https://www.szboran.cn/representative/)（欧盟、英国、美国、土耳其）：欧代、英代、美代、土耳其代表，满足欧盟 GPSR 等法规的责任人要求。
 - [平台入驻](https://www.szboran.cn/platforms/)（15 个跨境平台）：亚马逊、TEMU、TikTok Shop、速卖通、Allegro 等跨境平台入驻，按平台要求配备本土主体与 VAT。
 - [认证与更多服务](https://www.szboran.cn/representative/#more)（按产品评估）：CE、UKCA、FCC 等常规认证，EPREL 能效登记、METI 备案与 listing 申诉。
-- [合规资讯与政策指南（共 845 篇）](https://www.szboran.cn/guide/)：按 8 大静态专题支柱页与全库分页持续更新（含 [法国公司专题](https://www.szboran.cn/guide/topic/france-company/)、[欧盟电池护照专题](https://www.szboran.cn/guide/topic/battery-passport/)）。
+- [合规资讯与政策指南（共 854 篇）](https://www.szboran.cn/guide/)：按 8 大静态专题支柱页与全库分页持续更新（含 [法国公司专题](https://www.szboran.cn/guide/topic/france-company/)、[欧盟电池护照专题](https://www.szboran.cn/guide/topic/battery-passport/)）。
 - [合规工具合集（共 12 项）](https://www.szboran.cn/tools/)：无需登录，覆盖官方资质实时核验与跨境合规自查：
   - [VAT 有效性查询](https://www.szboran.cn/tools/vat-check/)（欧盟 27 国 + 英国）：对接欧盟 VIES 官方接口实时核验 27 国及北爱尔兰 VAT 税号，并支持英国 VAT 本地 Mod-97 算法预检与 HMRC 官方入口直达。
   - [EORI 有效性查询](https://www.szboran.cn/tools/eori-check/)（欧盟 EOS + 英国 GB）：自动识别英国 GB 与欧盟 27 国 / 北爱尔兰 XI 前缀，分别对接 HMRC 与欧盟海关 EOS 官方公开接口实时验证清关有效性。
@@ -120,7 +120,7 @@
 - [Worten](https://www.szboran.cn/platforms/worten/)：葡萄牙、西班牙的电器与综合零售平台。
 - [Fyndiq](https://www.szboran.cn/platforms/fyndiq/)：瑞典本土电商平台。
 
-## 七、合规资讯专题指南全文目录（共 845 篇）
+## 七、合规资讯专题指南全文目录（共 854 篇）
 
 - [欧盟电池护照 2027 年 2 月 18 日起强制：哪些电池要做、要准备什么](https://www.szboran.cn/guide/eu-battery-passport-2027/) [EPR 环保合规]：欧盟电池护照 2027 年 2 月 18 日起强制。电动自行车、电动滑板车、电动汽车电池，以及容量超过 2 kWh 的工业和储能电池要做。本文说明适用范围、责任方、护照内容和准备清单。
 - [机场电动行李牵引车与物流牵引车电池护照指南：NRMM 工业定类、BMS 开放与热失控测试](https://www.szboran.cn/guide/airport-electric-baggage-tractor-tug-battery-passport/) [EPR 环保合规]：面向出口欧洲机场地勤与大型物流枢纽的电动行李牵引车（Baggage Tractor）、货运牵引车与工业牵引拖车主机厂，解析非道路移动机械（NRMM）>2 kWh 工业电池护照强制义务、BMS 第 14 条健康度开放、热失控蔓延测试及欧洲工业电池 EPR。
@@ -158,6 +158,7 @@
 - [奥地利 VAT（4-8 周、20%）与奥地利 EPR 季度下号窗口协同落地指南](https://www.szboran.cn/guide/austria-vat-4-8-weeks-quarterly-annual-filing-guide/) [VAT 税务]：深度解析奥地利 VAT 4-8 周注册、20% 标准税率、季报加年报要求，并结合奥地利包装法/WEEE/电池法每年 1、4、7、10 月前两周集中下号与海牙认证规则，拆解德语区高客单价市场财税与环保打包落地排期。
 - [电动果园拖拉机与农田除草机器人出口欧盟：工业电池护照、泥水耐候打标与机械法规协同](https://www.szboran.cn/guide/autonomous-agricultural-tractor-weeding-robot-battery-eu/) [EPR 环保合规]：深度解析电动果园拖拉机（15–50 kWh）与农田除草机器人（3–15 kWh）在欧盟《电池法》(EU) 2023/1542 下的工业电池护照、防泥水农药激光铭牌、机械法规 (EU) 2023/1230 协同与欧洲农业大国 EPR 布局。
 - [无人售货机与智能快递柜备电卖欧洲：固定工业 >2 kWh 护照、低温安全与工业 EPR](https://www.szboran.cn/guide/autonomous-retail-vending-kiosk-backup-battery-eu/) [EPR 环保合规]：深度拆解无人售货机与户外智能快递柜备用锂电池出口欧盟核心红线：解析固定式工业备电 >2 kWh 电池护照与第 12 条 SBESS 安全、欧洲严冬低温充放电防护、钠电替代及多国工业 EPR 注册。
+- [外贸 B2B 出口欧美合规新红线：阿里国际站与独立站询盘如何应对电池护照、DoC 与 EPR](https://www.szboran.cn/guide/b2b-export-alibaba-international-eu-us-compliance/) [跨境平台合规]：打破“做外贸 B2B 不用管欧美零售合规”的陈旧误区，结合欧盟新电池法、GPSR、新产品责任指令与 REACH 规范，拆解欧美进口商签单必查的 EU DoC、电池护照、包装法责任划界与 DDP 贸易术语红线。
 - [锂电池包结构散热与 BMS 算法发明专利：储能与两轮车欧美布局策略](https://www.szboran.cn/guide/battery-pack-structure-bms-invention-patent-eu-us/) [商标与专利]：面向深圳便携/家庭储能与电动两轮车电池包制造企业，系统拆解快拆卡扣、防热失控泄压阀、散热流道与 BMS 算法三层欧美发明专利护城河，破解美国 § 101 与欧洲 EPO 软件审查难关，并协同欧盟新电池法合规趋势。
 - [比利时 Bebat 电池法合规指南：6-8 周含 AR 注册、荷法德三语标签与安特卫普清关](https://www.szboran.cn/guide/belgium-bebat-battery-epr-trilingual-passport-guide/) [EPR 环保合规]：全面拆解比利时 Bebat 电池法（6-8 周、年度申报含授权代表）注册实务，直击荷法德三官方语言区安全警示与电池标签痛点、安特卫普港电池清关查验及 2027-02-18 全品类二维码与电池护照落地方案。
 - [比利时安特卫普/列日 42 号清关递延：适用条件、单证链条与隐性稽查风险](https://www.szboran.cn/guide/belgium-customs-42-import-vat-deferment-compliance/) [VAT 税务]：深度拆解经比利时安特卫普港与列日机场走欧盟海关 42 号程序（Customs Procedure 42）免垫付 21% 进口 VAT 的五大法定前提、目的国有效欧盟税号与 VIES 核对、CMR/POD 跨国收货凭证留存及货代包税灰清稽查风险。
@@ -307,6 +308,7 @@
 - [欧洲站买家退货冲减、红字发票（Credit Note）与 VAT 销项税冲抵实操](https://www.szboran.cn/guide/eu-vat-return-refund-credit-note-accounting-guide/) [VAT 税务]：依据欧盟增值税指令第 90 条与第 219 条及英国 HMRC 规则，拆解欧洲站退货、取消订单与售后折让如何规范开具 Credit Note 在当期 VAT 申报中精准冲抵销项税，避免多缴冤枉税。
 - [欧洲 VAT 长期零申报为何易触发税局注销与稽查？合规边界与补报自救](https://www.szboran.cn/guide/eu-vat-zero-filing-risk-audit-trigger-guide/) [VAT 税务]：深度解析欧盟 DAC7 与 CESOP 数据互通监管下，欧洲 VAT 正常无销售零申报与隐匿仓存/漏报平台代扣/漏报 B2B 移仓虚假零申报的合规边界，拆解英德法意波捷稽查后果、强制注销风险与修正补报路径。
 - [年销千万级大卖欧洲多主体架构设计：法/德/波/英公司分工与风控隔离实战](https://www.szboran.cn/guide/europe-multi-entity-company-matrix-risk-isolation/) [海外公司]：面向年销千万级以上中大型跨境企业，深度拆解单主体运营欧洲市场的连带冻结陷阱，系统构建“顶层 IP 持有 + 欧洲清关进口 + 法/德/波欧盟平台矩阵 + 英国脱欧独立体”四层架构，并给出防穿透关联与转让定价风控铁律。
+- [欧洲多平台共仓合规 SOP：亚马逊、Temu、TikTok 与本土平台 VAT 合并申报及 EPR 汇总](https://www.szboran.cn/guide/europe-multi-platform-inventory-vat-epr-sync-sop/) [跨境平台合规]：深度拆解跨境卖家同步运营亚马逊、Temu、TikTok Shop 及欧洲本土平台共用海外仓时的合规联动难题，涵盖同一主体 VAT 合并申报逻辑、EPR 全渠道重量汇总去重口径、进项单证归档及 DAC7 数据对账实操。
 - [欧洲多店铺卖家 VAT 主体隔离、清关 EORI 绑定与防关联合规架构](https://www.szboran.cn/guide/europe-multi-store-vat-entity-isolation-compliance/) [VAT 税务]：深度解析跨境多店铺卖家在欧洲运营时，如何针对中国内地公司、香港公司与欧洲本土公司搭建独立的 VAT、EORI 清关与收款隔离架构，杜绝拼箱借号、进项失格与平台税务连带关联。
 - [欧洲发明专利（EP）实操指南：约 3 年授权周期与伦敦协定 8 国直接生效](https://www.szboran.cn/guide/european-patent-ep-london-agreement-8-countries-guide/) [商标与专利]：系统解析欧洲专利局（EPO）发明专利（回执 3-5 工作日、授权约 3 年、保护 20 年）审查流程与巴黎公约 12 个月/PCT 31 个月进入节点，详解德/英/法/爱/瑞/列/卢/摩伦敦协定 8 国免全文翻译直接生效及他国生效实操。
 - [芬兰、挪威与爱尔兰商标指南：周期对比与挪威非欧盟单独确权](https://www.szboran.cn/guide/finland-norway-ireland-trademark-registration-guide/) [商标与专利]：重点警示挪威并非欧盟成员国、欧盟商标在挪威完全无效，必须向 NIPO 单独注册（4–6 个月）；同步解析芬兰 PRH（4–6 个月）与爱尔兰 IPOI（9–12 个月）审查机制及配套 VAT/EPR 合规。
@@ -507,12 +509,14 @@
 - [日本外观专利（25 年）与实用新型（登记制 6-8 月）组合布局实操指南](https://www.szboran.cn/guide/japan-design-utility-model-patent-6-8-months-guide/) [商标与专利]：详解日本专利局（JPO）三大专利实务：日本外观专利（回执约 5 工作日、授权 6-8 月、25 年纸质证）、日本实用新型（登记制不实审、6-8 月、10 年）及日本发明（约 3 年，均以官方审核为准），拆解技术评价书维权前置红线与组合打法。
 - [日本 JCT 10% 消费税与合规发票指南：6-8 周下号、T 开头编号与 B2B 转化](https://www.szboran.cn/guide/japan-jct-10-percent-qualified-invoice-6-8-weeks-guide/) [VAT 税务]：围绕日本 10% 消费税（JCT）与合格发票保存制度（インボイス制度），详解 T 开头 13 位注册号、6-8 周办理周期与年度申报规则（以官方审核为准），拆解亚马逊日本站 B2B 企业购转化、进项税抵扣及电器类 METI 备案协同。
 - [日本 JPO 商标注册与 OA 答复指南：片假名发音检索、跨类似群组红线与分割救济](https://www.szboran.cn/guide/japan-jpo-trademark-oa-division-amazon-jp-guide/) [商标与专利]：深度解析日本特许厅（JPO）8–12 个月实质审查规则、英文与片假名发音（称呼）近似排查、单类超 22 个类似群组代码触发使用意图质疑及 OA 答复、分割申请与 2024 共存同意书新制实操。
+- [中国卖家开拓日本站全套合规指南：JCT、METI/PSE 与 JPO 商标专利落地时间轴](https://www.szboran.cn/guide/japan-market-entry-jct-meti-pse-jpo-trademark-guide/) [VAT 税务]：全面串联日本 JCT 消费税（10% 税率、6-8 周注册、年度申报）、电器 PSE 认证与 METI 备案，以及日本特许厅（JPO）商标（8-12 个月）与外观专利（6-8 个月）实务，为中国卖家提供日本站一站式合规排期与避坑手册。
 - [日本 PSC 消费产品安全法（菱形/圆形）：激光器、头盔与国内管理人新规](https://www.szboran.cn/guide/japan-psc-consumer-product-safety-laser-helmet-guide/) [授权代表与认证]：深度解析日本《消费生活用产品安全法》（PSC）菱形与圆形强制管控范围，聚焦便携激光器、乘车头盔、婴儿床及便携梯安全实务，拆解 2025 年 12 月 25 日施行的修正法对海外跨境卖家指定“国内管理人（日本代理人）”的刚性义务。
 - [日本电气用品安全法指南：PSE 菱形与圆形区别、METI 备案及充电器锂电小家电入日全流程](https://www.szboran.cn/guide/japan-pse-diamond-vs-circle-meti-filing-sop/) [授权代表与认证]：锚定柏然官网 METI 备案及菱形/圆形 PSE 核心区分，深度拆解日本《电气用品安全法》（DENAN）457 类电气用品边界、充电头与移动电源及小家电测试标准、2025 年底海外卖家国内管理人新规、铭牌标示红线与日本 JCT 税务协同。
 - [日本 TELEC（技适标志）认证指南：蓝牙/Wi-Fi 印刷、e-Label 与亚马逊抽检](https://www.szboran.cn/guide/japan-telec-giteki-wireless-certification-guide/) [授权代表与认证]：拆解日本《电波法》TELEC（技适标志 Giteki）强制认证实操：厘清蓝牙/Wi-Fi/2.4G 认证路径、整机与已认证模组本体印刷规范、电子显示（e-Label）合规门槛，以及亚马逊日本站无线设备抽检应对清单。
 - [Joom 欧洲平台入驻、GPSR 欧代绑定与轻小件 EPR 物流合规实操](https://www.szboran.cn/guide/joom-europe-marketplace-gpsr-epr-compliance-guide/) [跨境平台合规]：锚定柏然官网 Joom 欧洲市场综合平台定位，拆解轻小件 3C、家居与时尚卖家在 Joom 低门槛入驻后的必守合规底线：GPSR (EU) 2023/988 欧代绑定贴标、直发 IOSS 与海外仓 VAT 衔接、德法奥西多国 EPR 实操。
 - [Kaufland 欧洲五国（德捷斯波奥）一站入驻指南：多国 VAT 与 EPR 矩阵拆解](https://www.szboran.cn/guide/kaufland-global-marketplace-de-cz-sk-pl-at-guide/) [跨境平台合规]：全面拆解泛欧黑马平台 Kaufland Global Marketplace 统一后台同步德国、捷克、斯洛伐克、波兰、奥地利五国站点的核心合规清单，锚定五国 VAT、欧盟通用 EORI、多国 EPR 周期与奥地利季度集中下号窗口、GPSR 五语展示要点。
 - [硬件众筹（Kickstarter/Indiegogo）欧美日发货合规总表与倒排指南](https://www.szboran.cn/guide/kickstarter-indiegogo-hardware-launch-global-compliance/) [跨境平台合规]：按时间轴倒排硬件团队出海 Kickstarter 与 Indiegogo 全球发货合规总表，涵盖众筹前主体搭建、商标与美国临时专利防公开锁权，量产前 CE/FCC/UL/PSE/METI 认证，以及欧美日清关与 VAT/JCT 税务布局。
+- [中国卖家掘金韩国市场全攻略：韩国公司、Coupang 本土店与 KIPO 商标外观布局](https://www.szboran.cn/guide/korea-market-entry-kr-company-coupang-kipo-guide/) [海外公司]：深度串联韩国本土公司设立全套配套（地址、银行开户、海牙认证、当地手机卡、网络销售许可证与 Coupang 店铺开通）、第二年起季度增值税与每年 3 月法人税年审，以及 KIPO 商标（10-12 个月）与非实审外观（约 5 个月）防跟卖策略。
 - [拉脱维亚与爱沙尼亚电池法实战：6-8 周季度申报与波罗的海小语种合规](https://www.szboran.cn/guide/latvia-estonia-baltic-battery-epr-quarterly-guide/) [EPR 环保合规]：深度对比拉脱维亚（电池法/WEEE/包装法，约 6-8 周、季度、含基础回收）与爱沙尼亚（电池法/WEEE，约 6-8 周、季度、含基础回收）监管体系差异，解析两地跨语系小语种说明书方案与 2027 欧盟电池护照衔接。
 - [影视 COB 补光灯、RGB 棒灯与外拍闪光灯卖欧洲：第 11 条与 UN38.3 指南](https://www.szboran.cn/guide/led-cob-video-light-rgb-tube-cinema-battery-eu/) [EPR 环保合规]：深度拆解影视 COB 补光灯、RGB 全彩棒灯与摄影外拍闪光灯出口欧盟的电池合规路径：对比外置 NP-F/V 口电池与棒灯内置锂电的第 11 条合规差异、99 Wh 航运 UN38.3 边界与德法意西 EPR 实务。
 - [乐华梅兰（Leroy Merlin）入驻攻略：4-5 周含 OSS 与 DIY 建材 EPR](https://www.szboran.cn/guide/leroy-merlin-europe-diy-marketplace-oss-guide/) [跨境平台合规]：深度拆解欧洲家居建材零售巨头 Leroy Merlin（乐华梅兰）入驻路径（预计 4-5 周，含 OSS 申请），系统讲透 OSS 欧盟跨国税务与海外仓本土 VAT 边界、法国 DIY/园艺/建材/家具/灯泡全套 EPR 及 EPREL/CE 产品标准。
@@ -573,6 +577,7 @@
 - [海外专利转让与许可红线：美国约 2 个月登记与实体类型一致规范](https://www.szboran.cn/guide/patent-assignment-licensing-entity-type-us-eu-guide/) [商标与专利]：锚定柏然官网美国专利转让约 2 个月且转让双方实体类型需一致的实务要点，拆解 USPTO 微/小/大实体判定红线、跨主体转让引发专利不可实施风险、欧洲 EPC 第 72 条双向签字要求与跨境集团专利持权架构。
 - [新品先上架亚马逊再申海外专利？公开破坏新颖性与宽限期致命坑](https://www.szboran.cn/guide/patent-novelty-grace-period-amazon-listing-trap/) [商标与专利]：深度解析跨境新品“先上架亚马逊测款、爆单后再申请海外专利”的致命新颖性陷阱，全景对比中国、欧洲、美国、日本专利宽限期红线，梳理 6 类高频自杀式公开场景，建立先递交回执再曝光上架的标准护城河。
 - [PCT 国际专利实操：30/31 个月进欧美日韩国家阶段与 PPH 加速授权](https://www.szboran.cn/guide/pct-international-patent-30-31-months-national-phase/) [商标与专利]：深度拆解硬件科技企业借 PCT 国际专利申请争取 2.5 年海外市场验证期的完整路径，对照美/欧/英/日/韩 30 与 31 个月进入国家阶段节点、官网授权周期及借 ISR 书面意见走 PCT-PPH 加速授权实务要点。
+- [智能宠物用品品牌出海欧美：喂食器、猫砂盆与 GPS 项圈全栈合规指南](https://www.szboran.cn/guide/pet-tech-brand-eu-us-battery-fcc-epr-compliance/) [EPR 环保合规]：拆解智能喂食器、自动猫砂盆与宠物 GPS 项圈出海欧美核心合规链路：欧盟电池法 2027 可拆卸与二维码、德法英 EPR、FCC/RED 无线与网络安全、食品接触材质及欧美商标外观布局。
 - [菲律宾 IPOPHL 商标注册：6–10 个月周期与第 3/5 年强制 DAU 宣誓避坑](https://www.szboran.cn/guide/philippines-ipophl-trademark-registration-6-10-months/) [商标与专利]：依据《菲律宾知识产权法典》（RA 8293）与 IPOPHL 现行审查实务，详解菲律宾商标 6–10 个月预计周期（以官方审核为准）、第 3 年与第 5 年强制使用宣誓（DAU）自动撤销红线、纸质证书交接及东南亚电商平台确权实操。
 - [波兰 BDO 电池法与 2027 护照落地：共用 AR 编号 vs 波兰本土公司差异](https://www.szboran.cn/guide/poland-bdo-battery-epr-ar-vs-local-entity-guide/) [EPR 环保合规]：解析波兰 BDO 电池法（包装+电池 3-4 周、三项组合 8-12 周，年度申报）两大路径：非波兰企业共用 AR 编号机制与波兰本土公司独立登记差异，兼谈平台核验与 2027-02-18 电池护照波兰语落地。
 - [波兰包装法 BDO 注册、授权代表共用号规则、本土公司区别与年度台账攻略](https://www.szboran.cn/guide/poland-bdo-packaging-epr-ar-binding-guide/) [EPR 环保合规]：深度解析波兰包装法 BDO 实操（参考 3-4 周，年度申报，以官方审核为准）：拆解非波兰企业绑定授权代表（AR）共用 BDO 号机制、波兰本土公司独立注册差异、3 月 15 日年报台账及波兰 WEEE 组合办理规则。
@@ -609,6 +614,7 @@
 - [对讲机、头盔蓝牙对讲机与导览讲解器卖欧盟：卡扣电池优势、第 11 条改造与 RED 频段红线](https://www.szboran.cn/guide/portable-two-way-radio-walkie-talkie-intercom-battery-eu/) [EPR 环保合规]：深度解析手持对讲机（PMR446/DMR/POC）、摩托车与滑雪头盔蓝牙对讲机及景区导览讲解器出口欧盟的合规门槛：拆解卡扣电池包天然优势、头盔内置锂电第 11 条改模、PMR446 频段红线、USB-C 指令与多国 EPR。
 - [葡萄牙 APA/SILiAmb 电池法指南：季度申报、基础回收与 Worten 核验](https://www.szboran.cn/guide/portugal-apa-silia-battery-epr-quarterly-guide/) [EPR 环保合规]：拆解葡萄牙环境署（APA）SILiAmb 平台电池法登记（约 8-12 周、季度申报含基础回收）、欧洲葡萄牙语强制标签规范及伊比利亚头部平台 Worten 带电商品审核要点，护航 2027 欧盟电池护照过渡。
 - [葡萄牙 EPR 全解：SPV 包装法、Amb3E WEEE 季报与 Worten 准入指南](https://www.szboran.cn/guide/portugal-spv-amb3e-packaging-weee-quarterly-guide/) [EPR 环保合规]：依据葡萄牙第 152-D/2017 号法令（Unilex）与 APA SILiAmb 登记制度，系统拆解葡萄牙包装法、WEEE 与电池法（约 8-12 周、季度申报、含基础回收）实操路径，以及入驻 Worten 平台时葡萄牙与西班牙双边 EPR 联动要点。
+- [锂电工具品牌同步出海欧、美、日：安规认证、电池法、METI/JCT 与商标专利全景对比](https://www.szboran.cn/guide/power-tools-brand-eu-us-jp-tri-market-compliance/) [授权代表与认证]：面向无刷电钻、冲击扳手、锂电角磨机与园林工具品牌，一张总表横向对比欧盟（CE + 2027 电池二维码与可拆卸）、美国（UL/FCC + 美代 + USPTO）与日本（PSE/METI + JCT 10%）认证、EPR 及知识产权全景路径。
 - [海湾四国商标注册指南：卡塔尔、科威特、阿曼与巴林周期、POA 公认证与禁注红线](https://www.szboran.cn/guide/qatar-kuwait-oman-bahrain-gcc-trademark-guide/) [商标与专利]：补齐中东 GCC 品牌版图：深度对比卡塔尔（12-16 个月）、科威特（9-12 个月）、阿曼（12-18 个月）与巴林（8-12 个月）商标周期、海牙认证与使领馆双认证差异、巴林文字标配图规则及酒精猪肉禁注红线。
 - [罗马尼亚 AFM 电池法月度申报与 eMAG 带电入驻指南：基础回收及抽查实操](https://www.szboran.cn/guide/romania-afm-battery-epr-emag-monthly-guide/) [EPR 环保合规]：罗马尼亚电池法与 WEEE 办理周期均约 6-10 周且实行高频月度申报，电池法含基础回收而 WEEE 不含回收（以官方审核为准）。本文详解 ANPM 登记、AFM 月报节奏及东欧头部平台 eMAG 带电商品入驻（约 2-3 周）与抽查要点。
 - [罗马尼亚微企税制与东欧物流优势：对接 eMAG FBE 与欧盟 OSS 策略](https://www.szboran.cn/guide/romania-company-micro-enterprise-tax-emag-fbe-guide/) [海外公司]：深度解析罗马尼亚微企税制与标准 16% 企业所得税的适用边界，结合罗马尼亚加入申根体系后的东欧陆运提速红利、eMAG（2-3 周）及 FBE 区域履约网络，拆解欧盟成员国主体联动 VIES 与 OSS 税务申报的综合合规打法。
@@ -619,6 +625,7 @@
 - [房车逆变储能与 48V 副电瓶卖欧洲：>2 kWh 电池护照与 ECE R10 实操](https://www.szboran.cn/guide/rv-solar-mppt-inverter-all-in-one-battery-passport-eu/) [EPR 环保合规]：拆解房车 MPPT 逆变储能一体机与 48V 副电瓶（>2 kWh）欧盟合规：详解 2027 工业电池护照（V4 71 项与四层权限）、第 12 条储能安全、ECE R10、德国 TÜV 协同与工业电池法。
 - [沙特阿拉伯 SAIP 商标注册指南：8–12 个月周期、文化禁忌、海牙 POA 与消费品合规](https://www.szboran.cn/guide/saudi-arabia-saip-trademark-registration-8-12-months/) [商标与专利]：深入拆解沙特阿拉伯知识产权局（SAIP）8–12 个月商标注册流程、海合会商标法审查红线、中沙海牙认证（Apostille）POA 原件流转、宗教文化禁用元素排查及 SABER/SFDA/沙特 15% VAT 消费品出海协同。
 - [沙特 15% VAT 注册实操（2-3 周）：无店铺申请、季度申报与 ZATCA 电子发票](https://www.szboran.cn/guide/saudi-arabia-vat-15-percent-zatca-registration-guide/) [VAT 税务]：深度解析沙特阿拉伯 15% 增值税（VAT）注册与 ZATCA 税关一体化监管：境外卖家启用沙特 FBA 或本土仓触发零门槛义务，无平台店铺链接亦可申领，预计 2-3 周下号、季度申报（以官方审核为准），并详解 Fatoora 电子发票要点。
+- [深圳储能与阳台光储入欧五合一指南：电池护照、工业 EPR、VAT、欧代与专利 6 个月倒排表](https://www.szboran.cn/guide/shenzhen-energy-storage-eu-5-in-1-compliance-roadmap/) [EPR 环保合规]：面向深圳便携储能、户用储能与阳台光储（Balkonkraftwerk）品牌，按 6 个月倒排总表打通 2027-02-18 欧盟电池护照、德国工业电池法与 WEEE、德国 VAT（4-5 个月）、欧盟外观专利及欧代 GPSR 合规全链路。
 - [DTC 独立站出海欧美全栈合规：主体、OSS/Nexus、GPSR 与隐私蓝图](https://www.szboran.cn/guide/shopify-dtc-brand-global-compliance-full-stack/) [跨境平台合规]：为 Shopify 与 WooCommerce 出海品牌构建欧美全栈合规体系：串联香港/美国/英国/欧盟主体收单架构、欧盟 VAT OSS/IOSS 与美国销售税 Nexus、GPSR 欧代与 EPR、欧美商标专利及 GDPR/CCPA 隐私合规。
 - [Shopify 独立站卖欧洲与英国：OSS、IOSS 与英国 VAT 税率配置全攻略](https://www.szboran.cn/guide/shopify-dtc-independent-site-eu-uk-vat-oss-setup/) [VAT 税务]：深度拆解 Shopify DTC 独立站缺乏平台代扣代缴机制时，中国直邮与欧洲/英国海外仓分别如何规划 IOSS、欧盟 Union OSS 与英国 VAT，并给出后台税率与防重复征税配置步骤。
 - [新加坡商标注册：IPOS 8–12 个月周期、英文审查与 Lazada/Shopee 维权](https://www.szboran.cn/guide/singapore-ipos-trademark-registration-8-12-months/) [商标与专利]：依据《新加坡商标法》与 IPOS 现行审查规则，拆解新加坡商标 8–12 个月周期、3–5 个工作日受理回执与电子证书实务，详解标准词库与自定义申报差异、Lazada/Shopee 维权及东南亚五国区域总部品牌排期。
@@ -632,6 +639,7 @@
 - [智能电子棋盘与 STEM 编程机器人卖欧洲：EN 71 防误开与 2027 电池可拆卸指南](https://www.szboran.cn/guide/smart-electronic-chessboard-stem-coding-robot-battery-eu/) [EPR 环保合规]：深度拆解智能电子棋盘与 STEM 编程教育机器人出口欧盟的双重合规门槛：详解 14 岁以下玩具安全指令 EN 71 / EN IEC 62115、电池仓防儿童误开螺丝与第 11 条便携可拆卸协同方案、RED 儿童隐私与德法玩具 EPR。
 - [指纹挂锁、自行车智能 U 型锁与箱包蓝牙锁卖欧洲：2027 电池可拆卸论证与多国 EPR](https://www.szboran.cn/guide/smart-electronic-lock-cabinet-bike-fingerprint-lock-eu/) [EPR 环保合规]：深度拆解指纹挂锁、户外自行车智能 U 型锁与箱包蓝牙锁出口欧盟的合规核心：论证防雨防撬结构能否套用 2027 不可拆卸豁免，对比纽扣锂电与软包锂电分类、蓝牙 RED/生物识别隐私要求及德荷法比瑞多国 EPR 实务。
 - [家用交流充电桩（Wallbox）卖欧洲：主板备电电池豁免边界、MID 计量与德法 EPR](https://www.szboran.cn/guide/smart-ev-wallbox-charger-backup-battery-eu/) [EPR 环保合规]：深度拆解 7.4 kW–22 kW 家用交流充电桩（Wallbox）主板纽扣/锂亚备电电池出口欧盟合规：解析第 11 条可拆卸豁免与 MID/Eichrecht 计量铅封冲突、2027 二维码及德法 WEEE 与电池法双注册。
+- [智能家居 IoT 出海英欧合规路线图：RED 网络安全、英国 PSTI、EPREL 与 2027 电池法](https://www.szboran.cn/guide/smart-home-iot-brand-red-psti-eprel-battery-roadmap/) [授权代表与认证]：全面拆解 Wi-Fi、蓝牙与 Matter 智能家居出海欧盟和英国的核心强制要求：RED EN 18031 网络安全、英国 PSTI 三大基线、GDPR 数据合规、EPREL 能效登记及 2027-02-18 可拆卸电池改模节点。
 - [带灯化妆镜、感应橱柜灯与充电台灯欧盟合规：EPREL 豁免与德国 WEEE](https://www.szboran.cn/guide/smart-mirror-makeup-vanity-light-battery-eu/) [EPR 环保合规]：深度拆解带灯智能化妆镜、超薄感应橱柜灯与无线充电台灯出口欧盟的核心合规：EPREL 能效登记豁免边界判定、玻璃镜体与超薄铝槽电池可拆改模难度、德国 WEEE 照明设备分类避坑。
 - [智能宠物烘干箱、电子围栏与 GPS 项圈卖欧洲：防水豁免边界、安全认证与电池 EPR](https://www.szboran.cn/guide/smart-pet-dryer-box-gps-tracker-backup-battery-eu/) [EPR 环保合规]：深度拆解智能宠物烘干箱（含断电应急后备锂电）、电子围栏与户外防水宠物 GPS 定位项圈的欧盟合规全链路：厘清 IP67/IP68 项圈在 2027 电池法第 11 条下的真实豁免边界、烘干箱强电温控 LVD/RED 安全及德国 WEEE 三类精准分流。
 - [手持物流 PDA、扫码枪与移动 POS 机卖欧洲：快换电池仓、5 年备件与多国 B2B 合规](https://www.szboran.cn/guide/smart-pos-handheld-barcode-scanner-pda-battery-eu/) [EPR 环保合规]：全面拆解手持物流 PDA、无线扫码枪与移动收银 POS 机出口欧盟核心合规要求：解析商用快换电池仓与 PCI 防拆平衡、第 11 条 5 年备件机制、2027 二维码、RED 网络安全及多国 B2B WEEE/电池法。
@@ -680,7 +688,8 @@
 - [泰国商标注册攻略：DIP 16–18 个月周期、严苛商品描述与 POA 公证](https://www.szboran.cn/guide/thailand-dip-trademark-registration-16-18-months/) [商标与专利]：依据《泰国商标法》与商业部知识产权厅（DIP）审查口径，详解泰国商标 16–18 个月周期、约 1 个月受理回执（不含公证时间）与纸质证书实务，深度拆解商品细项描述规范、POA 公证排期及 60 日答辩红线。
 - [TikTok Shop 法国授权入驻（1-2 周）与法国 EPR/GPSR 合规清单](https://www.szboran.cn/guide/tiktok-shop-france-authorized-entry-1-2-weeks-guide/) [跨境平台合规]：锚定柏然官网现行实务周期，解析 TikTok Shop 法国授权入驻（约 1-2 周，以官方审核为准）的准入路径，深度拆解美妆、3C 电子与家居三大爆款类目入法必备资质、法国 AGEC 全品类 EPR、Triman 标与 GPSR 落地要点。
 - [TikTok Shop 波兰公司入驻（1-2 周）与欧洲跨境店合规对比及达人带货避坑](https://www.szboran.cn/guide/tiktok-shop-poland-entity-1-2-weeks-entry-guide/) [跨境平台合规]：锚定柏然官网现行实务周期，拆解以波兰本土公司入驻 TikTok Shop 欧洲站（约 1-2 周，以官方审核为准）与欧洲跨境店的合规差异，涵盖波兰公司设立、CRBR 与电子签名、月度 VAT/EORI、BDO 及达人带货合规红线。
-- [TikTok Shop 英美本土店合规指南：英国 Ltd+PAYE 与美国 C-Corp+EIN 防封实务](https://www.szboran.cn/guide/tiktok-shop-uk-us-local-store-company-compliance/) [跨境平台合规]：全面拆解 TikTok Shop 英国本土店与美国本土店的主体注册、税务登记与真实性二审要点，结合英国 Ltd、ECCTA 董事核验与 PAYE 雇员申报、美国 C 型公司与 EIN、本土仓发货轨迹，帮助卖家构建长效稳健的防封号架构。
+- [TikTok Shop 英美本土店合规：英国 Ltd+PAYE 与美国 C-Corp 防封](https://www.szboran.cn/guide/tiktok-shop-uk-us-local-store-company-compliance/) [跨境平台合规]：全面拆解 TikTok Shop 英国本土店与美国本土店的主体注册、税务登记与真实性二审要点，结合英国 Ltd、ECCTA 董事核验与 PAYE 雇员申报、美国 C 型公司与 EIN、本土仓发货轨迹，帮助卖家构建长效稳健的防封号架构。
+- [玩具与母婴品牌出海欧美全指南：美国 CPC、欧盟 EN71、法国四重 EPR 与外观防仿](https://www.szboran.cn/guide/toys-baby-products-brand-cpc-en71-france-epr-guide/) [授权代表与认证]：深度拆解玩具与母婴品牌出海美国和欧洲的核心准入门槛：美国 CPC 与防误吞/里斯法案电池仓规范、欧盟 EN71 与 EN 62115 电动玩具安全、法国玩具四重 EPR 打包排期及欧美外观防仿策略。
 - [尼斯分类第 25/28/35 类选类策略：服装、玩具运动与独立站零售保护边界](https://www.szboran.cn/guide/trademark-nice-classification-class-25-28-35-lifestyle/) [商标与专利]：深度拆解时尚服饰（第 25 类）、玩具与户外健身器材（第 28 类）及跨境独立站/连锁零售（第 35 类）的商标保护边界，剖析美国服装装饰性驳回、瑜伽垫/帐篷跨类大坑以及“35 类并非万能备案类”的实务真相。
 - [尼斯分类第 7/11/12 类选类实务：电动工具、灯具小家电与两轮车防交叉漏报](https://www.szboran.cn/guide/trademark-nice-classification-class-7-11-12-hardware/) [商标与专利]：针对深圳及珠三角硬件工厂出海，深度拆解尼斯分类第 7 类（电动工具/清洁机）、第 11 类（灯具/加热制冷家电）与第 12 类（E-bike/汽摩配件）精准划分规则，梳理第 8/9/28 类交叉雷区与欧美多类布局策略。
 - [尼斯分类第 9 类选词避坑指南：消费电子、锂电池储能与软件 App 怎么报](https://www.szboran.cn/guide/trademark-nice-classification-class-9-electronics-guide/) [商标与专利]：专为 3C 消费电子、储能锂电池及智能硬件 App 卖家拆解尼斯分类第 9 类选词实务：梳理 0901 与 0922 等核心群组易漏词、美国 USPTO 软件功能描述驳回雷区、欧盟 TMclass 覆盖策略及跨类边界防范。
